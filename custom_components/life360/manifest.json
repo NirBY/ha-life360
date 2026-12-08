@@ -1,14 +1,22 @@
 {
   "domain": "life360",
   "name": "Life360",
-  "categories": ["presence_location"],
-  "codeowners": ["@pnbruckner"],
+  "categories": [
+    "presence_location"
+  ],
+  "codeowners": [
+    "@NirBY"
+  ],
   "config_flow": true,
-  "documentation": "https://github.com/pnbruckner/ha-life360/blob/0.11.0/README.md",
+  "documentation": "https://github.com/NirBY/ha-life360",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/pnbruckner/ha-life360/issues",
-  "loggers": ["life360"],
-  "requirements": ["life360==7.2.0"],
+  "issue_tracker": "https://github.com/NirBY/ha-life360/issues",
+  "loggers": [
+    "life360"
+  ],
+  "requirements": [
+    "life360==7.2.0"
+  ],
   "single_config_entry": true,
-  "version": "0.11.0"
+  "version": "0.11.1"
 }

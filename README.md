@@ -1,3 +1,9 @@
+# Life360 — Quota Guard support fork
+
+Maintained in **NirBY/ha-life360** from [pnbruckner/ha-life360](https://github.com/pnbruckner/ha-life360). Original authors and license are retained. This fork adds integration-owned request counters; it is not the upstream/default HACS distribution.
+
+Install/update this fork through **HACS → Custom repositories → Integration** using `https://github.com/NirBY/ha-life360`. Keep this repository selected for future updates. Do not install both forks of the same integration domain at once. Existing config entries and credentials are reused; do not delete the integration from Devices & services.
+
 # <img src="https://brands.home-assistant.io/life360/icon.png" alt="Life360" width="50" height="50"/> Life360
 
 A [Home Assistant](https://www.home-assistant.io/) integration for Life360.
